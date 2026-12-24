@@ -19,14 +19,14 @@ Using systems biology and network-based approaches, this project characterizes g
 ## Purpose of the Code
 This repository contains scripts and workflows for:
 
-- Gene Co-expression Network Construction: Applying weighted gene co-expression network analysis (WGCNA) to identify modules of co-expressed genes.
+- **Gene Co-expression Network Construction:** Applying weighted gene co-expression network analysis (WGCNA) to identify modules of co-expressed genes.
 
-- Hub Gene Identification: Identifying highly connected hub genes and module eigengenes associated with PCB exposure and folic acid supplementation.
+- **Hub Gene Identification:** Identifying highly connected hub genes and module eigengenes associated with PCB exposure and folic acid supplementation.
 
-- Sex- and Tissue-Specific Network Comparisons: Comparing gene co-expression networks between male and female offspring and across embryonic brain and placenta to characterize sex- and tissue-specific network architecture.
+- **Sex- and Tissue-Specific Network Comparisons:** Comparing gene co-expression networks between male and female offspring and across embryonic brain and placenta to characterize sex- and tissue-specific network architecture.
 
-- Dose-Response Analysis: Characterizing PCB dose-dependent transcriptional changes and their associations with gene co-expression modules.
+- **Dose-Response Analysis:** Characterizing PCB dose-dependent transcriptional changes and their associations with gene co-expression modules.
 
-- Folic Acid Supplementation Analysis: Investigating the potential protective or modulatory effects of maternal folic acid supplementation on PCB-associated transcriptional responses.
+- **Folic Acid Supplementation Analysis:** Investigating the potential protective or modulatory effects of maternal folic acid supplementation on PCB-associated transcriptional responses.
 
-- Pathway and Functional Enrichment: Identifying biological pathways and functional processes represented by exposure-associated gene modules.
+- **Pathway and Functional Enrichment:** Identifying biological pathways and functional processes represented by exposure-associated gene modules.
