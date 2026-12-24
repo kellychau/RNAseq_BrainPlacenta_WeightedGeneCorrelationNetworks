@@ -33,4 +33,92 @@ This repository contains scripts and workflows for:
 
 ## Figures
 
-<img src="https://raw.githubusercontent.com/kellychau/RNAseqWeightedGeneCorrelationNetworksPCBBrainPlacenta/main/figures/Fig1_StudyDesign.jpeg" alt="Figure 1" width="800">
+<p><b>Figure 1. Study design and computational analysis methods</b></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kellychau/RNAseqWeightedGeneCorrelationNetworksPCBBrainPlacenta/main/figures/Fig1_StudyDesign.jpeg"
+       alt="Figure 1"
+       width="600"
+       style="height: auto; object-fit: contain;">
+</p>
+
+<table>
+  <tr>
+    <td align="center">
+      <b>Figure 2. Sex consensus network across brain and placenta.</b>
+    </td>
+    <td align="center">
+      <b>Figure 3. KEGG pathway enrichment of sex consensus networks.</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/kellychau/RNAseqWeightedGeneCorrelationNetworksPCBBrainPlacenta/main/figures/Fig2_SexConsensusNetworkAcrossBrainandPlacenta.jpeg" width="100%">
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/kellychau/RNAseqWeightedGeneCorrelationNetworksPCBBrainPlacenta/main/figures/Fig3_SexConsensus_KEGGTerms.jpeg" width="100%">
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center">
+      <b>Figure 4. Tissue consensus network across male and female groups.</b>
+    </td>
+    <td align="center">
+      <b>Figure 5. KEGG pathway enrichment of tissue consensus networks.</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/kellychau/RNAseqWeightedGeneCorrelationNetworksPCBBrainPlacenta/main/figures/Fig4_TissueConsensusNetworkAcrossMaleandFemale.jpeg"
+           width="100%" alt="Figure 4">
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/kellychau/RNAseqWeightedGeneCorrelationNetworksPCBBrainPlacenta/main/figures/Fig5_TissueConsensus_KEGGTerms.jpeg"
+           width="100%" alt="Figure 5">
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center">
+      <b>Figure 6. Folate study: sex consensus networks across tissues.</b>
+    </td>
+    <td align="center">
+      <b>Figure 7. Folate study: tissue consensus networks across sex.</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/kellychau/RNAseqWeightedGeneCorrelationNetworksPCBBrainPlacenta/main/figures/Fig6_FolateStudy_SexConsensusNetworksAcrossTissues.jpeg"
+           width="100%" alt="Figure 6">
+    </td>
+    <td align="center" width="50%">
+      <img src="https://raw.githubusercontent.com/kellychau/RNAseqWeightedGeneCorrelationNetworksPCBBrainPlacenta/main/figures/Fig7_FolateStudy_TissueConsensusNetworksAcrossSex.jpeg"
+           width="100%" alt="Figure 7">
+    </td>
+  </tr>
+</table>
+
+<p><b>Figure 8. Folate study: KEGG pathway enrichment of sex and tissue consensus networks.</b></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kellychau/RNAseqWeightedGeneCorrelationNetworksPCBBrainPlacenta/main/figures/Fig8_FolateStudy_Sex%26Tissue_KEGGTerms.jpeg"
+       alt="Figure 8"
+       width="600"
+       style="height: auto;">
+</p>
+
+<p><b>Figure 9. XIST dose-dependent expression and module correlations.</b></p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kellychau/RNAseqWeightedGeneCorrelationNetworksPCBBrainPlacenta/main/figures/Fig9_XIST_DoseDependentExpressionandModuleCorrelations.jpeg"
+       alt="Figure 9"
+       width="600"
+       style="height: auto;">
+</p>
+
+
