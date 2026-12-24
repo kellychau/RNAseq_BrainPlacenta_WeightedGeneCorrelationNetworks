@@ -33,7 +33,4 @@ This repository contains scripts and workflows for:
 
 ## Figures
 
-
-![Figure 1](results/Fig1_StudyDesign.jpeg)
-
-
+![Figure 1](figures/Fig1_StudyDesign.jpeg)
