@@ -30,3 +30,10 @@ This repository contains scripts and workflows for:
 - **Folic Acid Supplementation Analysis:** Investigating the potential protective or modulatory effects of maternal folic acid supplementation on PCB-associated transcriptional responses.
 
 - **Pathway and Functional Enrichment:** Identifying biological pathways and functional processes represented by exposure-associated gene modules.
+
+## Figures
+
+
+![Figure 1](results/Fig1_StudyDesign.jpeg)
+
+
