@@ -33,4 +33,4 @@ This repository contains scripts and workflows for:
 
 ## Figures
 
-![Figure 1](figures/Fig1_StudyDesign.jpeg)
+<img src="https://raw.githubusercontent.com/kellychau/RNAseqWeightedGeneCorrelationNetworksPCBBrainPlacenta/main/figures/Fig1_StudyDesign.jpeg" alt="Figure 1" width="800">
